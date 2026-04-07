@@ -1,0 +1,11 @@
+git init
+git init <folder_path>
+
+git add <file_name>
+git add -A
+
+git status
+
+
+
+
